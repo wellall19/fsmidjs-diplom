@@ -1,0 +1,30 @@
+.book-carousel {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.book-carousel-track {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.book-carousel-control {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 16px;
+}
+
+.card {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+}

@@ -1,0 +1,16 @@
+.search-form {
+    width: 100%;
+    max-width: 732px;
+    min-height: 500px;
+
+    background-color: var(--form-bg);
+}
+
+.date-picker {
+    display: flex;
+    gap: 48px;
+}
+
+.search-form-button {
+    align-self: center;
+}

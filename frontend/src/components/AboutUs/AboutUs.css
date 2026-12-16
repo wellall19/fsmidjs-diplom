@@ -1,0 +1,49 @@
+.about-us-selection {  
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 556px;
+
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    border-radius: 32px;
+
+    background-color: var(--accent-bg);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.about-us-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 142px;
+}
+
+div .text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    width: 100%;
+}
+
+.about-us-images {
+    position: relative;
+}
+
+.about-us-image-background {
+    position: absolute;
+    top: -122px;
+    left: -120px;
+    z-index: 0;
+}
+
+.about-us-image-books {
+    position: relative;
+    z-index: 1;
+}

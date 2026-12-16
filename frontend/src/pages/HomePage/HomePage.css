@@ -1,0 +1,6 @@
+.home-page-content {
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+    padding-top: 120px;
+}

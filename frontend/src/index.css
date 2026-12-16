@@ -1,0 +1,138 @@
+:root {
+  --button-1: #FFC33E;
+  --button-1-pressed: #F49425;
+  --button-2: #6AA378;
+  --button-2-pressed: #23685B;
+  --button-3: #FF4347;
+  --bg: #F6FFF7;
+  --accent-bg: #F0FFF1;
+  --form-bg: #D6EAD8;
+  --card-bg: #FFFEF0;
+  --placeholder: #93A497;
+  --disabled: #98A49B;
+  --disabled-text: #69786C;
+  --error: #FF2125;
+  --text: #000000;
+  --border: #000000;
+  --error-toast-bg: #FFD8D8;
+
+  --btn-shadow: 4px 4px 0 0 #000000;
+  --small-btn-shadow: 2px 2px 0 0 #000000;
+  
+  --sans: 'Montserrat Variable', sans-serif;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  background: transparent;
+}
+
+a, textarea, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button, a {
+  font-weight: 600;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  width: calc(100% - 32px);
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+h1{
+  font-size: 36px;
+  font-weight: 600;
+  margin: 0;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.p-bigger {
+  line-height: 1.5;
+}
+
+label {
+  font-weight: 600;
+}
+
+.logo {
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+::placeholder {
+  color: var(--placeholder);
+  opacity: 1;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 32px;
+
+  padding: 32px;
+}
